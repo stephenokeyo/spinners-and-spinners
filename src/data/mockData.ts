@@ -1,1 +1,3 @@
-export const HERO_IMAGE = '/src/assets/images/hero_luxury_fashion_1793028909349.jpg';
+import heroImage from '../assets/images/hero_luxury_fashion_1793028909349.jpg';
+
+export const HERO_IMAGE = heroImage;
