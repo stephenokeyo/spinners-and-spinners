@@ -6,6 +6,7 @@
   "scripts": {
     "dev": "vite --port=3000 --host=0.0.0.0",
     "build": "vite build",
+    "vercel-build": "npm run build && node -e \"const fs=require('node:fs');fs.rmSync('public/assets',{recursive:true,force:true});fs.mkdirSync('public/assets',{recursive:true});fs.cpSync('dist/assets','public/assets',{recursive:true})\"",
     "start": "node server/index.js",
     "server": "node server/index.js",
     "preview": "vite preview",
